@@ -3,7 +3,7 @@
 
 package:
   name: r-rextendr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 45f65fc766e2b22886f2e2e8f9fb59b3cda3c7af03878e15c83dfecc303a14ab
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
